@@ -1,0 +1,19 @@
+# 1. initialize git
+git init
+
+# 2. set your identity if not already set
+git config user.name "SHERLOCK363"
+git config user.email "shlomokuruvillamathew2@gmail.com"
+
+# 3. add files and commit
+git add index.html
+git commit -m "Initial commit - add index.html for GitHub Pages"
+
+# 4. add remote (use the URL shown by GitHub; https form shown below)
+git remote add origin https://github.com/<your-username>/You’ve been hacked. All files are being copied.git
+
+# 5. ensure main branch exists and is named main
+git branch -M main
+
+# 6. push to GitHub
+git push -u origin main
